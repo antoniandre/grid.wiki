@@ -8,7 +8,8 @@ Cells may have different dimensions but The Grid will rearrange the order to avo
 ## How does it work?
 It works with units. Each cell has a dimension given in units like 1, 2, 3 units per width and/or height.
 
-1 - The Grid will internally place the cells you provide in your HTML inside a matrix to check for the empty spaces.
-2 - Once the calculation is done The Grid will render the cells at the best position with absolute coordinates.
+1. The Grid will internally place the cells you provide in your HTML inside a matrix to check for the empty spaces.
+2. Once the calculation is done The Grid will render the cells at the best position with absolute coordinates.
+
 The absolute positioning will allow The grid to animate the moves of the cells when sorting, filtering, or changing breakpoint.
 
